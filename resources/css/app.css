@@ -1,0 +1,163 @@
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/newsreader";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme inline {
+    /* ========================================
+       FONTS
+    ======================================== */
+
+    --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Newsreader", ui-serif, Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+    /* ========================================
+       BRAND COLORS
+    ======================================== */
+
+    --color-primary: #0f5f5a;
+    --color-primary-hover: #0b4a46;
+    --color-primary-dark: #004642;
+    --color-primary-light: #e3f1ef;
+
+    --color-secondary: #e9a23b;
+    --color-secondary-hover: #b7791f;
+    --color-secondary-dark: #a56a0a;
+    --color-secondary-light: #fbf1dc;
+
+    --color-tertiary: #2a423f;
+
+    /* ========================================
+       BACKGROUND & SURFACES
+    ======================================== */
+
+    --color-background: #faf7f2;
+
+    --color-surface: #fff8f3;
+    --color-surface-dim: #e2d8d0;
+    --color-surface-bright: #fff8f3;
+
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #fcf2e9;
+    --color-surface-container: #f6ece4;
+    --color-surface-container-high: #f0e7de;
+    --color-surface-container-highest: #eae1d8;
+
+    /* ========================================
+       TEXT COLORS
+    ======================================== */
+
+    --color-foreground: #1f1b16;
+    --color-on-surface: #1f1b16;
+    --color-muted: #6f675c;
+    --color-muted-foreground: #6f675c;
+    --color-on-surface-variant: #3f4947;
+
+    /* ========================================
+       BORDERS & OUTLINES
+    ======================================== */
+
+    --color-border: #e8e2d8;
+    --color-outline: #6f7977;
+    --color-outline-variant: #bec9c7;
+    --color-perforation: #d6cec1;
+
+    /* ========================================
+       STATUS COLORS
+    ======================================== */
+
+    --color-success: #2e8b57;
+    --color-success-light: #e6f4ec;
+
+    --color-warning: #b7791f;
+    --color-warning-light: #fbf1dc;
+
+    --color-destructive: #c2562d;
+    --color-destructive-light: #fbe9e1;
+
+    --color-error: #ba1a1a;
+    --color-error-light: #ffdad6;
+
+    --color-neutral: #6f675c;
+    --color-neutral-light: #efebe4;
+
+    /* ========================================
+       INVERSE COLORS
+    ======================================== */
+
+    --color-inverse-surface: #34302a;
+    --color-inverse-on-surface: #f9efe6;
+    --color-inverse-primary: #8ed3cc;
+
+    /* ========================================
+       BORDER RADIUS
+    ======================================== */
+
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+    --radius-full: 9999px;
+
+    /* ========================================
+       CUSTOM SPACING
+    ======================================== */
+
+    --spacing-gutter: 1rem;
+    --spacing-gutter-desktop: 1.5rem;
+
+    --spacing-margin: 1rem;
+    --spacing-margin-desktop: 2.5rem;
+
+    --spacing-space-xs: 0.25rem;
+    --spacing-space-sm: 0.5rem;
+    --spacing-space-md: 1rem;
+    --spacing-space-lg: 1.5rem;
+    --spacing-space-xl: 2.5rem;
+}
+
+@layer utilities {
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@layer components {
+    .text-display {
+        @apply font-serif text-[40px] leading-12 font-semibold tracking-[-0.02em];
+    }
+
+    .text-display-mobile {
+        @apply font-serif text-[32px] leading-[40px] font-semibold tracking-[-0.01em];
+    }
+
+    .text-headline-lg {
+        @apply font-serif text-[30px] leading-9.5 font-semibold tracking-[-0.015em];
+    }
+
+    .text-headline-md {
+        @apply font-serif text-[22px] leading-7 font-medium;
+    }
+
+    .text-label {
+        @apply font-sans text-xs leading-4 font-semibold tracking-wide uppercase text-gray-500;
+    }
+
+    .text-receipt {
+        @apply font-mono text-[13px] leading-4.5 font-medium tabular-nums;
+    }
+
+    .text-receipt-stamp {
+        @apply font-mono text-[11px] leading-3.5 font-bold tracking-[0.08em] tabular-nums;
+    }
+}
